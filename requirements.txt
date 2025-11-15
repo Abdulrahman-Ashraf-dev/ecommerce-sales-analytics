@@ -3,3 +3,6 @@
  matplotlib
  numpy
  plotly.express
+ mlxtend
+ scikit-learn
+ 
